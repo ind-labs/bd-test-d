@@ -1,0 +1,6 @@
+namespace bdtest.d
+
+/// "hello, <name>"
+pub fn greet(name: str) -> str {
+    "hello, $name"
+}

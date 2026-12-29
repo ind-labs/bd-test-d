@@ -1,0 +1,5 @@
+namespace bdtest.d
+
+test "greet says hello" {
+    assert greet("e") == "hello, e"
+}
